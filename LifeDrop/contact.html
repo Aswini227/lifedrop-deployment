@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us - LifeDrop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #cce7ff, #e6f2ff);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      background-color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: crimson;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: crimson;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 0 10px;
+      color: crimson;
+    }
+
+    .contact-section {
+      max-width: 600px;
+      background: white;
+      margin: 30px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .contact-buttons button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      background: crimson;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-buttons button:hover {
+      background-color: darkred;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+      background: #f5f5f5;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo">🩸 LifeDrop</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="user_register.html">Register</a>
+         <a href="donor_login.html">Donor Login</a>
+
+      <a href="contact.html">Contact</a>
+
+          <a href="about.html">About</a>
+
+    </div>
+  </nav>
+
+  <header>
+    <h1>Contact Us</h1>
+  </header>
+
+  <section class="contact-section">
+    <h2>We'd love to hear from you!</h2>
+    <form action="contact.php" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <div class="contact-buttons">
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 LifeDrop | Built with ❤️ for a better world</p>
+  </footer>
+</body>
+</html>

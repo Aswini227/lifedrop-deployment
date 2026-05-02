@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LifeDrop - Blood Donation Website</title>
+
+
+  
+
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      color: black;
+      overflow: hidden;
+    }
+
+    
+    .video-background {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1;
+      object-fit: cover;
+    }
+
+    
+    .overlay {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      font-size: 1.1rem;
+      border: 2px solid #fff;
+      color: #fff;
+      background: transparent;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .btn:hover {
+      background: #ff3b3f;
+      border-color: #ff3b3f;
+    }
+
+    nav {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+    }
+
+    nav a {
+      color: black;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #df1e1b;
+    }
+
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      font-size: 24px;
+      font-weight: bold;
+  
+    }
+
+   .preloader {
+  align-items: center;
+  background: rgb(0, 0, 0);
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  left: 0;
+  position: fixed;
+  top: 0;
+  transition: opacity 0.3s linear;
+  width: 100%;
+  z-index: 9999;
+  pointer-events: none;
+}
+  </style>
+  
+</head>
+
+
+<body>
+  <div class="preloader">
+    <img src="pre-loader.svg" alt="spinner">
+</div>
+
+  
+  <video autoplay muted loop class="video-background">
+    <source src="./video/homevideo1.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Page Content -->
+  <div class="overlay">
+    <div class="logo">🩸 LifeDrop</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="user_register.html">Register</a>
+      <a href="donor_login.html">Donor Login</a>
+      <a href="contact.html">Contact</a>
+          <a href="about.html">About</a>
+        <a href="admin_login.php">Admin</a>
+
+
+    </nav>
+
+    <h1>Start Saving Lives</h1>
+    <p>Become a donor or request for blood. Every drop counts.</p>
+    <a href="user_register.html" class="btn">Register</a>
+  </div>
+
+  
+  <footer>
+    <p>© 2025 LifeDrop | Built with ❤️ for a better world</p>
+  </footer>
+
+ <script>
+        const preloader = document.querySelector('.preloader');
+        const fadeEffect = setInterval(() => {
+            if (!preloader.style.opacity) {
+                preloader.style.opacity = 1;
+            }
+            if (preloader.style.opacity > 0) {
+                preloader.style.opacity -= 1.5;
+            } else {
+                clearInterval(fadeEffect);
+            }
+        }, 1500);
+        window.addEventListener('load', fadeEffect);
+    </script>
+
+ 
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - LifeDrop</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #fff);
+      color: #333;
+      overflow-x: hidden;
+    }
+    nav {
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: black;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: red;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 20px;
+      animation: fadeInDown 1s ease-out;
+    }
+    header h1 {
+      font-size: 38px;
+      color: #b71c1c;
+      margin-bottom: 15px;
+    }
+    header p {
+      font-size: 18px;
+      color: #444;
+      max-width: 700px;
+      margin: auto;
+    }
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px 20px;
+      gap: 40px;
+    }
+    .info-box {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+      max-width: 280px;
+      text-align: center;
+      transform: translateY(30px);
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+    }
+    .info-box:nth-child(2) {
+      animation-delay: 0.3s;
+    }
+    .info-box:nth-child(3) {
+      animation-delay: 0.6s;
+    }
+    .info-box i {
+      font-size: 48px;
+      color: crimson;
+      margin-bottom: 15px;
+    }
+    .info-box h3 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+    .info-box p {
+      font-size: 15px;
+      color: #555;
+    }
+    footer {
+      background-color: #222;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    
+    <a href="index.html">Home</a>
+    <a href="user_register.html">Register</a>
+      <a href="donor_login.html">Donor Login</a>
+
+    <a href="contact.html">Contact</a>
+
+    <a href="about.html">About</a>
+
+  </nav>
+  <header>
+    <h1>What Is LifeDrop All About?</h1>
+    <p>We address blood emergencies by connecting voluntary blood donors with people in need — fast, simple, and reliable.</p>
+  </header>
+  <section class="info-grid">
+    <div class="info-box">
+      <i class="fas fa-hand-holding-heart"></i>
+      <h3>What We Do</h3>
+      <p>LifeDrop helps people who need blood to find available donors easily.WE directly connect the person in need with the donors ,making the process quick,safe and reliable. </p>
+    </div>
+    <div class="info-box">
+      <i class="fas fa-heartbeat"></i>
+      <h3>Innovative Approach</h3>
+      <p>LifeDrop leverages smart technology to instantly show available donors based on blood group and location.</p>
+    </div>
+    <div class="info-box">
+      <i class="fas fa-network-wired"></i>
+      <h3>Community Network</h3>
+      <p>We collaborate with hospitals, local groups, and individuals to form a nationwide emergency response network.</p>
+    </div>
+  </section>
+   <footer>
+    <p>© 2025 LifeDrop | Built with ❤️ for a better world</p>
+  </footer>
+</body>
+</html>
